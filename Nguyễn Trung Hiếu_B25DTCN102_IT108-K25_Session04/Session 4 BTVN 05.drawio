@@ -1,0 +1,73 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Page-1" id="79sy430hLJWJkFRaZ1T3">
+    <mxGraphModel dx="786" dy="524" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-2" value="" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-3" value="&lt;font size=&quot;3&quot;&gt;Mở chương trình&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="390" y="65" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="zo3kRZcuos-kDvG3dgCi-4" target="zo3kRZcuos-kDvG3dgCi-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-4" value="" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="160" width="135" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-5" value="&lt;font size=&quot;3&quot;&gt;Nhập ba số nguyên A,B, C&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="388" y="185" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="zo3kRZcuos-kDvG3dgCi-6" target="zo3kRZcuos-kDvG3dgCi-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-6" value="" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="280" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-7" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Gắn max=A&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="388" y="295" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="zo3kRZcuos-kDvG3dgCi-8" target="zo3kRZcuos-kDvG3dgCi-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-8" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="360" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-9" value="B&amp;gt;max ?" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="395" y="385" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-10" value="&lt;font size=&quot;3&quot;&gt;Gắn Max B&lt;/font&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="550" y="450" width="125" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-12" value="&lt;font size=&quot;3&quot;&gt;In giá trị max&lt;/font&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="680" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="zo3kRZcuos-kDvG3dgCi-41" target="zo3kRZcuos-kDvG3dgCi-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-41" value="&lt;font size=&quot;3&quot;&gt;C&amp;gt;max?&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="560" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.421;entryY=0.057;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="zo3kRZcuos-kDvG3dgCi-8" target="zo3kRZcuos-kDvG3dgCi-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1.005;entryY=0.617;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="zo3kRZcuos-kDvG3dgCi-10" target="zo3kRZcuos-kDvG3dgCi-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-47" value="&lt;font size=&quot;3&quot;&gt;Đóng chương trình&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="800" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.444;entryY=0.05;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="zo3kRZcuos-kDvG3dgCi-12" target="zo3kRZcuos-kDvG3dgCi-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-49" value="có" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="370" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="zo3kRZcuos-kDvG3dgCi-50" value="không" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="470" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
